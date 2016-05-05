@@ -4,7 +4,7 @@
 **This repo aims to create a  simple and powerful 2D rope editor for unity3D. This is an optimized version from the rope editor that is used in [Dabdob](https://play.google.com/store/apps/details?id=com.PerfectPixel.Dabdob) Game**
 
 <p align="center">
-  <img src="https://dl.dropbox.com/s/343kk325d8cgq5u/cover.png?dl=0">
+  <img src="https://dl.dropbox.com/s/ce475g1adon1luj/cover-mini.png?dl=0">
 </p>
 
 ## **Getting Started**
@@ -23,8 +23,10 @@ _**Download the unity package from unity [Asset Store](https://www.assetstore.un
 * **Overlap Factor** specify the overlapping factor between the segments. 
 * **With Physics** option specify if the rope should simulate the physics behaviors or not. if the With Physics is checked and your segment prefabs does not contains a Rigidbody component the rope editor will add a Rigidbody component with default values to all segments, if your segments does not contain a collider component the rope editor won't add one.
 * **Hange First Segment** and **Hang Last Segment** determine  if the rope should be hanged from the start and end or not if any of them are checked a small point should be appear on the scene to determine the point which the rope should hanged from. If the point overlap and object with Rigidbody its color will be changed to magenta and the rope will be hinged with this object, otherwise the point color will be blue and the rope is hinged with the world.
-* Use Bend Limits determin
-* Begin dragging your nodes in the scene view to the desired position.
-* To add a new node press and hold on Shift key then move the mouse to desired location, the editor will show you the two nodes that your new node will inserted between them, click the mouse left button to add the node.
-* To delete node press and hold the Ctrl key and move the mouse to the node that you want to delete, then click the left mouse button.
-* Getting the edit nodes by code is very easy, you need to get the `Polyline` component of the object and it contains a public `List<Vector3>` called `Node` that contains your nodes (check the Example1_Path).
+* **Use Bend Limits** determine if the segment hinge joint should has limits or not the limit specified by the **Bend Limits** property.
+* Break Force option is available on Unity 5 only and determine if the segments joints is breakable or not.
+* you may need to press on the Update button after change any value from the last options, or the rope will be updated automatically if you start dragging any node in the scene.
+* The rope editing is done in the Scene view it is very similar to the basic editing providing by the [Polyline Editor](https://www.assetstore.unity3d.com/en/#!/content/60300) Asset.
+ 1.  Begin dragging your nodes in the scene view to the desired position.
+ 2. To add a new node press and hold on Shift key then move the mouse to desired location, the editor will show you the two nodes that your new node will inserted between them, click the mouse left button to add the node.
+ 3. To delete node press and hold the Ctrl key and move the mouse to the node that you want to delete, then click the left mouse button.
