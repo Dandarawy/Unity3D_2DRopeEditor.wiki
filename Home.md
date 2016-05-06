@@ -11,6 +11,9 @@
 _**Download the unity package from unity [Asset Store](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=publisher:19351) (the link will be available soon).**_ 
 
 ### How to Use:
+<img align="right" src="https://dl.dropbox.com/s/yxdcjaz78ww1lhu/inspector.png?dl=0">
+
+
 * To create a new rope choose a rope from GameObject menu or from create menu on hierarchy, or add a rope script to an existing game object. 
 * Now you need to provide the rope script with the segment prefabs, the segment can be anything that has a SpriteRenderer, if you want to add a Collider to the rope, add the Collider to your segments prefabs, also if you want to change the default Rigidbody values for the rope segment add a Rigidbody component to your segment prefab with your custom configuration, otherwise the rope editor will add a Rigidbody to all segments (if you check the With Physics check box) with the default values.
 * **Segment Mode** specify how the rope editor will switch between prefabs in your list if the list contains more than one
