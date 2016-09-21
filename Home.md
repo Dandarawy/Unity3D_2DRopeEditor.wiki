@@ -8,7 +8,7 @@
 </p>
 
 ## **Getting Started**
-_**Download the unity package from unity [Asset Store](https://www.assetstore.unity3d.com/en/#!/search/page=1/sortby=popularity/query=publisher:19351).**_ 
+_**Download the unity package from unity [Asset Store](	http://u3d.as/t47).**_ 
 
 ### How to Use:
 <img align="right" src="https://dl.dropbox.com/s/yxdcjaz78ww1lhu/inspector.png?dl=0">
